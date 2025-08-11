@@ -1,0 +1,40 @@
+@model IEnumerable<HarcamaTakip.Models.Expense>
+
+@{
+    ViewData["Title"] = "Gider Listesi";
+}
+
+<h1>Gider Listesi</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Yeni Gider Ekle</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Açıklama</th>
+            <th>Tutar</th>
+            <th>Kategori</th>
+            <th>Tarih</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Description</td>
+                <td>@item.Amount.ToString("C")</td>
+                <td>@item.Category</td>
+                <td>@item.ExpenseDate.ToShortDateString()</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Düzenle</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Detaylar</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Sil</a>
+                </td>
+            </tr>
+        }
+</tbody>
+</table>

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HarcamaTakip")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2dca580e2991b05d4605757f2db559316e7fd42")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d88dfb1f82a304e05ba588757bdc8c6383ac237")]
 [assembly: System.Reflection.AssemblyProductAttribute("HarcamaTakip")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HarcamaTakip")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
